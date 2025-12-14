@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<button id="editJobBtn">Edit Job Title</button>
+<button id="themeBtn">Dark zMode</button>
+
+<div class="navbar">
+  <center>
+    <h2>
+      <a href="#home">Home</a> 
+      <a href="#about">About Me</a>
+<hr style="height:5px; background-color:pink; border:none;">
+ 
+    </h2>
+  </center>
+</div>
+
+<center>
+  <table>
+    <tr>
+      <td>
+<div id="home">
+  <center style="margin-top: 0; padding-top: 0;">
+    <p id="greetingMessage" style="text-align:center; font-weight:bold; color:#F875AA; margin-bottom: 5px;"></p>
+    <img src="C:\Users\QUENG\Downloads\mosura.jpg" alt="Profile Image" width="200" height="200" class="profile-pic">
+  </center>
+
+  <div class="profile-box">
+    <h2 id="jobTitle" style="font-family: Arial; text-align: center; color: #F875AA; margin-top: 1px; margin-bottom: 4px;">
+      Raizel Jasmine M. Mosura
+    </h2>
+    <dt style="text-align: center;">Second-year BSIT college student | NU Fairview</dt>
+  </div>
+
+  <hr style="height: 5px; background-color: pink; border: none; width:400px;">
+
+  <div class="contact-box">
+    <h3>Contact</h3>
+    <dt>Email: mosurarm@students.nu-fairview.edu.ph</dt>
+    <dt>Contact: 0123456789</dt>
+  </div>
+
+  <hr style="height: 5px; background-color: pink; border: none; width:400px;">
+
+  <button id="toggleSkillsBtn">Hide Skills</button>
+
+  <div id="skillsSection">
+    <div class="skills-row">
+      <div class="bubble-box">
+        <h3>General Skills</h3>
+        <ul>
+          <li>Creativity</li>
+          <li>Multi-Tasking</li>
+          <li>Communication</li>
+        </ul>
+      </div>
+      <div class="bubble-box">
+        <h3>Frontend Skills</h3>
+        <ul>
+          <li>HTML</li>
+          <li>Python</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+      </td>
+
+      <td>
+        <div id="about" style="line-height: 1.5;">
+          <div class="top-banner"></div>
+          <dt>
+            <center>
+              <h2 style="margin-bottom: 4px; color: pink; font-family: Arial;">About Me</h2>
+              <hr style="height: 5px; background-color: pink; border: none; width:400px; margin-top: 0;">
+            </center>
+          </dt>
+
+          <dt style="width:520px; line-height:20px; text-align:justify;">
+            Her name is Raizel Jasmine M. Mosura, but you can call her Jas for short. She's a second-year college student at NU Fairview, taking up a BSIT course.
+          </dt>
+          <br>
+          <dt>Age: 19 years old</dt>
+          <dt>Birthday: May 10, 2004</dt>
+          <dt>Address: Greater Lagro, Q.C.</dt>
+          <dt>Favorite Color: She loves every color</dt>
+          <dt>Favorite Drink: Soy Milk</dt>
+
+          <div class="traits-row">
+            <div class="personalit-bubble">
+              <h3 style="font-family: Arial; color: #F875AA; font-size: 20px; margin-top: 1px;">Personality</h3>
+              <ul>
+                <li style="color: #386DAB; font-weight: bold">Bubbly</li>
+                <li style="color: #386DAB; font-weight: bold">Funny</li>
+                <li style="color: #386DAB; font-weight: bold">Out-Going</li>
+              </ul>
+            </div>
+
+            <div class="strength-bubble">
+              <h3 style="font-family: Arial; color: #F875AA; font-size: 20px; margin-top: 1px;">Strength</h3>
+              <ul>
+                <li style="color: #386DAB; font-weight: bold;">Family</li>
+                <li style="color: #386DAB; font-weight: bold">Friends</li>
+                <li style="color: #386DAB; font-weight: bold">Partner</li>
+              </ul>
+            </div>
+          </div>
+ 
+          <div class="inpu-box">
+            <h2 style="color: white;">Message Me</h2>
+            <form action="submit" method="post" onsubmit="return validateForm()">
+              <p style="color: #E0588D; font-weight: bold;">
+                Name:
+                <input type="text" name="name" id="nameField" style="color: black; height: 20px; border-radius: 5px;" required placeholder="Enter your name">
+              </p>
+              <p style="color: #E0588D; font-weight: bold;">
+                Email:
+                <input type="email" name="email" id="emailField" style="color: black; height: 20px; border-radius: 5px;" required placeholder="Enter your email">
+              </p>
+              <p style="color: #E0588D; font-weight: bold;">
+                Message:
+                <textarea id="msgBox" maxlength="200" style="font-family: Arial; height: 150px; width: 500px; resize: none;" placeholder="Type your message here..."></textarea>
+              </p>
+              <p style="color: #E0588D;">Characters left: <span id="counter">200</span></p>
+              <p>
+                <input type="submit" value="Send" class="send-button">
+              </p>
+            </form>
+          </div>
+
+<hr style="height:5px; background-color:#EB4B98; border:none;">
+
+
+          <div>
+            <p><center><strong>WebProg - Web Programming 2025</strong></center></p>
+            <p id="dateDisplay" style="text-align:center;"></p>
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</center>
+
+</body>
+</html>

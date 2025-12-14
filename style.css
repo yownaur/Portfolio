@@ -1,0 +1,86 @@
+.dark-mode {
+  background-color: #121212; 
+  color: white;              
+}
+ 
+#themeBtn, #editJobBtn, #toggleSkillsBtn {
+  background-color: #F875AA;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+}
+ 
+.navbar a {
+  text-align: center;
+  text-decoration: none;
+  padding: 10px;
+  font-family: Arial;
+  color: pink;
+  background-color: #F7EFD2;
+}
+ 
+.profile-pic {
+  width: 200px;   
+  border-radius: 10px;  
+  margin-top: 0.5px;   
+  margin-bottom: 15px;
+}
+ 
+.skills-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px auto;
+  color: #EB4B98;
+}
+ 
+.bubble-box {
+  background-color: #ffe4ec;
+  border-radius: 15px;
+  padding: 15px;
+  width: 165px;
+}
+ 
+.top-banner {
+  width: 100%;
+  height: 100px;
+  background-image: url('https://i.pinimg.com/1200x/bf/85/09/bf85092791b558c1ba5c62ce296de849.jpg');
+  background-size: cover;
+  background-position: center;
+}
+ 
+.personalit-bubble,
+.strength-bubble {
+  background-color: #D9F3FA;
+  border-radius: 15px;
+  padding: 15px;
+  width: 228px;
+  margin: 12px;
+}
+ 
+.traits-row {
+  display: flex;
+}
+ 
+body {
+  background-color: #FAF3E1;
+  font-family: Arial, sans-serif;
+}
+ 
+.send-button {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  background-color: pink;
+  color: white;
+  border: 5px #EE6983;
+  padding: 5px 25px;
+}
+ 
+.inpu-box {
+  background-color: #FFA4A4;  
+  padding: 0.3px 5px;
+  border-radius: 10
